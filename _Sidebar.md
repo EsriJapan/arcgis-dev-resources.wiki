@@ -1,7 +1,5 @@
 [Home](https://github.com/EsriJapan/arcgis-dev-resources/wiki)
 
----
-
 ### 全般
 * 開発者アカウントの作成
 * 地図サービスの公開
