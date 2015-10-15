@@ -1,10 +1,14 @@
 [Home](https://github.com/EsriJapan/arcgis-dev-resources/wiki)
+
 ---
+
 ### 全般
 * 開発者アカウントの作成
 * 地図サービスの公開
 * Web マップの作成
+
 ---
+
 ### 開発
 * 地図アプリの作成
     * サンプル コードのダウンロード
