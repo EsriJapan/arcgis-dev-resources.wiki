@@ -1,4 +1,4 @@
-<!--
+
 [Home](https://github.com/EsriJapan/arcgis-dev-resources/wiki)
 
 ### 全般
@@ -22,4 +22,3 @@
     * [Android](http://arcg.is/1PiwBfG)
     * [iOS](http://arcg.is/1LlUgpi)
     * [JavaScript](http://arcg.is/1X5Q0Sl)
--->
