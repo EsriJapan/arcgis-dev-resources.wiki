@@ -1,2 +1,2 @@
-[Home](https://github.com/EsriJapan/arcgis-dev-resources/wiki)
-[ページの更新方法](https://github.com/EsriJapan/arcgis-dev-resources/wiki/%E3%83%9A%E3%83%BC%E3%82%B8%E3%81%AE%E6%9B%B4%E6%96%B0%E6%96%B9%E6%B3%95)
+- [Home](https://github.com/EsriJapan/arcgis-dev-resources/wiki)
+- [ページの更新方法](https://github.com/EsriJapan/arcgis-dev-resources/wiki/%E3%83%9A%E3%83%BC%E3%82%B8%E3%81%AE%E6%9B%B4%E6%96%B0%E6%96%B9%E6%B3%95)
