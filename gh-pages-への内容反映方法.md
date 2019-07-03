@@ -32,6 +32,7 @@ $ git branch
   master
 * myghpages
 ```
+※ただの移動は git checkout "ブランチ名"
 
 ローカルのmasterとマージする
 ```
@@ -61,6 +62,8 @@ To https://github.com/wakanasato/arcgis-dev-resources.git
 ■フォークしているリポジトリから、Esri japanのgh-pagesへプルリクエストをかける
 
 いつも通りGUIからEsrijapan　GitHub へリクエストする
+//追記2019/07/03
+プルリクエストが表示されない場合はマージ元とマージ先のリポジトリを確認する
 
 管理者はマージする
 
