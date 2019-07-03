@@ -61,9 +61,7 @@ To https://github.com/wakanasato/arcgis-dev-resources.git
 ```
 ■フォークしているリポジトリから、Esri japanのgh-pagesへプルリクエストをかける
 
-いつも通りGUIからEsrijapan　GitHub へリクエストする
-//追記2019/07/03
-プルリクエストが表示されない場合はマージ元とマージ先のリポジトリを確認する
+いつも通りGUIから EsriJapan GitHub へリクエストする（プルリクエストが表示されない場合はマージ元とマージ先のリポジトリを確認する）
 
 管理者はマージする
 
